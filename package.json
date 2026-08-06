@@ -39,7 +39,7 @@
     "gulp-sourcemaps": "^3.0.0",
     "gulp-uglify": "^3.0.2",
     "handlebars": "^4.7.9",
-    "postcss": "^8.5.13",
+    "postcss": "^8.5.23",
     "pump": "^3.0.4",
     "sass": "^1.99.0"
   },
